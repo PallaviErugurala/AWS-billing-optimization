@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BC0401 AWS waste cleanup (sample data only)
 Setup: pip install boto3 "moto[ec2]"   |   Java 17+
 Test (simulated AWS, no account needed): python3 test_solution.py ; javac CostByCustomer.java ; java CostByCustomer results/inventory.csv
@@ -14,3 +15,7 @@ Real TEST account use (not yet tried on real AWS):
    It does not apply to the management account, and may block tools that launch without tags.
 New resources have no CloudWatch history, so idle servers are only reported after 7 daily data points.
 Put Keep=true on anything that must never be flagged.
+=======
+# AWS-billing-optimization
+AWS-billing-optimization
+>>>>>>> e14a645ab5c9fd95f62b29118f0ce720f33ffb03
