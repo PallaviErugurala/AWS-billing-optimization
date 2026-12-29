@@ -1,0 +1,7 @@
+service,month1_inr,month4_inr
+EC2 servers,290000,640000
+EBS disks,90000,290000
+EBS snapshots,40000,180000
+RDS database,80000,85000
+Data transfer,80000,80000
+Other,20000,25000

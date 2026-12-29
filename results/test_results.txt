@@ -1,0 +1,38 @@
+  found: test-idle-1 | peak CPU 1.5% over 13 days
+  found: test-idle-2 | peak CPU 2.2% over 13 days
+  found: disk-orphan-1 | not attached, 500 GB
+  found: disk-orphan-2 | not attached, 300 GB
+  found: snap-old-1 | 44 days old, source disk deleted
+  found: snap-old-2 | 44 days old, source disk deleted
+PASS - unused found 6/6
+PASS - false positives 0
+PASS - no approval: nothing changed
+PASS - dry run: nothing changed
+PASS - partial approval: only the approved disk removed
+  action: test-idle-1 stopped
+  action: test-idle-2 stopped
+  action: disk-orphan-2 backed up
+  action: snap-old-1 deleted
+  action: snap-old-2 deleted
+PASS - nothing flagged after cleanup
+PASS - both deleted disks have a backup
+Monthly cost before USD 461.89 (INR 42,655); after USD 258.11 (INR 23,837)
+Saving USD 203.78 (INR 18,819) = 44.1%
+Saving after 30-day backups expire: 52.8%
+PASS - saving at least 35%
+PASS - Wed 23:00: test server stopped
+PASS - night run leaves prod running
+PASS - Saturday: stays stopped
+PASS - Mon 09:00: restarted
+PASS - idle servers not restarted
+PASS - budget alerts at 50/80/100 configured
+
+14/14 checks passed
+
+SAMPLE bill growth (illustrative):
+  EC2 servers    +350,000  50.0%
+  EBS disks      +200,000  28.6%
+  EBS snapshots  +140,000  20.0%
+  RDS database   +  5,000   0.7%
+  Other          +  5,000   0.7%
+  Data transfer  +      0   0.0%

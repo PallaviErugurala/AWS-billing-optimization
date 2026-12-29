@@ -1,0 +1,4 @@
+CustA        USD    84.38  INR      7792
+CustB        USD    66.14  INR      6108
+CustC        USD    66.14  INR      6108
+UNLABELLED   USD    41.46  INR      3829

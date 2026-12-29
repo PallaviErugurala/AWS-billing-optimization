@@ -1,0 +1,12 @@
+id,customer,monthly_usd
+i-3ef535c06236f4408,CustA,65.408
+i-8280ed37710fbd93e,CustB,65.408
+i-f78c72703123067bf,CustC,65.408
+vol-c22aae90d5eba41f0,CustA,0.7296
+vol-9cd75523862afe8aa,CustB,0.7296
+vol-d776833ec0ba66caf,CustC,0.7296
+vol-3068b42c910d25327,,0.7296
+vol-a9adb4d5ae5d65b35,,0.7296
+vol-84119654a0e28758b,CustA,18.240000000000002
+snap-cf9a72ba74a4e2f8d,,25.0
+snap-fd1389633ea116d10,,15.0
